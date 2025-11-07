@@ -5,7 +5,7 @@
     "version": "1.0.0",
 
     "scheme": "party",
-    "platforms": ["ios", "android"],
+    "platforms": ["web", "ios", "android"],
     "web": {
       "bundler": "metro",
       "output": "static",
@@ -14,7 +14,6 @@
     "plugins": ["expo-router"],
     "experiments": {
       "typedRoutes": true,
-
       "tsconfigPaths": true
     },
 
